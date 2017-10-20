@@ -46,13 +46,11 @@ After you create the blog application, switch to its folder:
 $ cd blog
 ```
 The blog directory has a number of auto-generated files and folders that make up the structure of a Rails application. Most of the work in this tutorial will happen in the app folder, but here's a basic rundown on the function of each of the files and folders that Rails created by default:
-{| class="wikitable"
-|-
-! File/Folder 	
-! Purpose
-|-
+
+| File/Folder 	| Purpose       |
+| ------------- |:-------------:|
 | app/ 	
-| Contains the controllers, models, views, helpers, mailers, channels, jobs and assets for your application. You'll focus on this folder for the remainder of this guide.
+| Contains the controllers, models, views, helpers, mailers, channels, jobs and assets for your application. You'll focus on this folder for the remainder of this guide.|
 | bin/ 	
 | Contains the rails script that starts your app and can contain other scripts you use to setup, update, deploy or run your application.
 | config/ 	
